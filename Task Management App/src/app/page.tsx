@@ -1,3 +1,4 @@
+// Main frontend component for the task management UI.
 'use client';
 
 import { useState, useEffect } from 'react';
